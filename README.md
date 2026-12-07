@@ -10,33 +10,41 @@
  4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
  
  ## PROCEDURE
- 1.	Open new file and then select sketch icon.
- 2.	Select the plane for sketching. 
- 3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
  
- ![image](https://user-images.githubusercontent.com/113594316/198232594-2187c1c1-4e85-437f-99f7-263bb1a3e968.png)
- 4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232771-48e6582d-4410-430a-a9d4-70e400255580.png)
- 
- 5.	Use inspect feature to measure the dimensions of sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232845-1608e574-732c-44b2-9921-39e920b70e2e.png)
- 
- 6.	After finishing the sketch use finish sketch option to finalize the sketch.
- ![image](https://user-images.githubusercontent.com/113594316/198232907-8275f39c-9031-4cf4-b0c4-8eb568e477ab.png)
- 7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232997-7172a35b-79a2-45e4-88a3-5e741b4d90ce.png)
- 
- ![image](https://user-images.githubusercontent.com/113594316/198233011-28615257-fc2b-4c81-852a-49722c948e07.png)
- 
- 
- ## SKETCH
- ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
+1. Open the Autodesk Fusion 360 software on the computer. 
+2. Create a new design by selecting File → New Design. 
+3. Select the Create Sketch option and choose the XY plane. 
+4. Select the Circle Tool and draw the central circle using the given dimensions.
 
- ## OUTPUT
+<img width="656" height="323" alt="image" src="https://github.com/user-attachments/assets/98b2c209-161d-477d-a13f-9cfe54ca8f96" />
+5. Draw the concentric circles around the central circle using the specified radii
+
+<img width="665" height="365" alt="image" src="https://github.com/user-attachments/assets/7eb59eee-61af-4d86-a72f-01ca7a120bd1" />
+6. Use the Line Tool and Arc Tool to draw the outer boundary of the given sketch. 
+
+<img width="662" height="341" alt="image" src="https://github.com/user-attachments/assets/de06b653-8433-4e53-8d5b-b30aee8f55d5" />
+7. Draw the six outer circular portions and their corresponding holes according to the 
+given dimensions.
+
+<img width="657" height="362" alt="image" src="https://github.com/user-attachments/assets/0dda41fa-97bd-4c01-9212-b22babef8c21" />
+8. Use the Trim Tool to remove the unwanted portions of the circles and arcs. 
+9. Apply the required geometric constraints to maintain the correct shape and 
+alignment. 
+10. Use the Dimension Tool (D) to specify all the given dimensions, such as R15, R20, 
+R21, R32, R40, 50 mm and 60 mm. 
+11. Check the sketch carefully and ensure that all the dimensions match the given 
+diagram.
+
+<img width="664" height="315" alt="image" src="https://github.com/user-attachments/assets/d899210e-6765-4fe4-a2ef-ca76ac8fbd81" />
+
+12. Finally, save the completed sketch in Autodesk Fusion 360.
+
+
+## OUTPUT
+
+<img width="659" height="315" alt="image" src="https://github.com/user-attachments/assets/3d291142-5808-48b8-a379-b67893249630" />
+
  
  
  ## RESULT
- Thus the given sketch is drawn and drafted using fusion 360 tool.
+ Thus the given sketch is drawn and using fusion 360 tool.
