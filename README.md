@@ -17,16 +17,20 @@
 4. Select the Circle Tool and draw the central circle using the given dimensions.
 
 <img width="656" height="323" alt="image" src="https://github.com/user-attachments/assets/98b2c209-161d-477d-a13f-9cfe54ca8f96" />
+
 5. Draw the concentric circles around the central circle using the specified radii
 
 <img width="665" height="365" alt="image" src="https://github.com/user-attachments/assets/7eb59eee-61af-4d86-a72f-01ca7a120bd1" />
+
 6. Use the Line Tool and Arc Tool to draw the outer boundary of the given sketch. 
 
 <img width="662" height="341" alt="image" src="https://github.com/user-attachments/assets/de06b653-8433-4e53-8d5b-b30aee8f55d5" />
+
 7. Draw the six outer circular portions and their corresponding holes according to the 
 given dimensions.
 
 <img width="657" height="362" alt="image" src="https://github.com/user-attachments/assets/0dda41fa-97bd-4c01-9212-b22babef8c21" />
+
 8. Use the Trim Tool to remove the unwanted portions of the circles and arcs. 
 9. Apply the required geometric constraints to maintain the correct shape and 
 alignment. 
